@@ -1,0 +1,17 @@
+{
+    "image2": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAA8A/wDwAAAACP+I/4AAAA8EREREQPAAAA/0/0/wAAAAAAT/QAAAAAAPBERA8AAAAA8EREDwAA8P9PRET0/w+PiESUSUSI+I+IRJRJRIj4////RET///8ABABP9ABAAAAAAE/0AAAAAAAAT/QAAAAAAADwDwAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "Avion Nazul"
+    },
+    "image1": {
+        "data": "hwQQABAAAAAAAAD/DwAAAAAAAC/yAAAAAAAAL/IAAAAAAAAv8gAAAPD//y/y//8PLyIib/YiIvIvIiJv9iIi8v///y/y////AADwL/IPAAAAAAAv8gAAAAAAAC/yAAAAAAAAL/IAAAAA8P8v8v8PAAAvIvIvIvIAAPD/8i//DwAAAAD//wAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "Aviones neonazis"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myImages"
+    }
+}
